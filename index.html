@@ -61,6 +61,9 @@
 
 <body>
 
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
   <!-- Custom cursor (desktop only via CSS @media pointer: fine) -->
   <div class="cursor-dot"  aria-hidden="true"></div>
   <div class="cursor-ring" aria-hidden="true"></div>
@@ -134,15 +137,24 @@
             </div>
           </div>
 
-          <!-- Name -->
+          <!-- Name — Stroke + Fill treatment -->
           <h1 class="hero-title" aria-label="Manish Gupta">
-            <span class="hero-name-line">MANISH</span>
-            <span class="hero-name-line grad">GUPTA</span>
+            <span class="hero-name-line name-stroke">MANISH</span>
+            <span class="hero-name-line name-fill">GUPTA</span>
           </h1>
+
+          <!-- Decorative name divider -->
+          <div class="hero-name-divider" aria-hidden="true">
+            <span class="divider-line"></span>
+            <span class="divider-label">Portfolio · 2026</span>
+            <span class="divider-line"></span>
+          </div>
 
           <!-- Tagline with typing -->
           <p class="hero-tagline">
+            <span class="tagline-bracket" aria-hidden="true">[</span>
             <span id="typing-text" aria-live="polite">Python Developer</span>
+            <span class="tagline-bracket" aria-hidden="true">]</span>
             <span class="sep" aria-hidden="true">·</span>
             CSE Student
             <span class="sep" aria-hidden="true">·</span>
@@ -208,7 +220,8 @@
 
           <!-- Left: Big headline (sticky on desktop) -->
           <div class="fade-left">
-            <span class="section-eyebrow">About</span>
+            <div class="section-num" aria-hidden="true">01</div>
+            <span class="section-eyebrow" style="display:block; margin-bottom: 0.2rem;">About</span>
             <h2 class="about-big-text">
               <span class="line">Building.</span>
               <span class="line dim">Learning.</span>
@@ -277,7 +290,8 @@
       <div class="container">
 
         <div class="fade-up">
-          <span class="section-eyebrow">Skills</span>
+          <div class="section-num" aria-hidden="true">02</div>
+          <span class="section-eyebrow" style="display:block; margin-bottom: 0.2rem;">Skills</span>
           <h2 class="section-title">Technical <span class="accent">Stack</span></h2>
           <p class="section-sub">
             Languages, tools, and technologies I've learned, used, or actively explored.
@@ -398,7 +412,8 @@
       <div class="container">
 
         <div class="fade-up">
-          <span class="section-eyebrow">Projects</span>
+          <div class="section-num" aria-hidden="true">03</div>
+          <span class="section-eyebrow" style="display:block; margin-bottom: 0.2rem;">Projects</span>
           <h2 class="section-title">What I've <span class="accent">Built</span></h2>
           <p class="section-sub">
             Practical work from my academic journey — built to learn, explore, and demonstrate real skills.
@@ -536,7 +551,8 @@
       <div class="container">
 
         <div class="fade-up">
-          <span class="section-eyebrow">Education</span>
+          <div class="section-num" aria-hidden="true">04</div>
+          <span class="section-eyebrow" style="display:block; margin-bottom: 0.2rem;">Education</span>
           <h2 class="section-title">My <span class="accent">Background</span></h2>
         </div>
 
@@ -592,7 +608,8 @@
     <section id="learning" aria-label="Currently exploring">
       <div class="container">
         <div class="fade-up" style="margin-bottom:2.5rem;">
-          <span class="section-eyebrow">Learning</span>
+          <div class="section-num" aria-hidden="true">05</div>
+          <span class="section-eyebrow" style="display:block; margin-bottom: 0.2rem;">Learning</span>
           <h2 class="section-title">Currently <span class="accent">Exploring</span></h2>
         </div>
       </div>
@@ -688,7 +705,8 @@
       <div class="container">
         <div class="contact-wrapper fade-up">
 
-          <span class="contact-eyebrow">// get in touch</span>
+          <div class="section-num" aria-hidden="true" style="margin-bottom: 0;">06</div>
+          <span class="contact-eyebrow" style="display:block; margin-top: 0.2rem;">// get in touch</span>
 
           <h2 class="contact-headline">
             Let's build<br />

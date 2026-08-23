@@ -5,6 +5,20 @@
    ============================================================ */
 
 /* ============================================================
+   0. SCROLL PROGRESS
+   ============================================================ */
+(function initScrollProgress() {
+  const progressBar = document.getElementById('scroll-progress');
+  if (!progressBar) return;
+
+  window.addEventListener('scroll', function() {
+    const windowHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    const scrolled = (window.scrollY / windowHeight) * 100;
+    progressBar.style.width = scrolled + '%';
+  }, { passive: true });
+})();
+
+/* ============================================================
    1. CUSTOM CURSOR
    ============================================================ */
 (function initCursor() {
