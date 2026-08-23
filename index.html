@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Manish Gupta | CSE Student & AI/ML Enthusiast</title>
+  <meta name="description" content="Portfolio of Manish Gupta — B.Tech CSE (AI & ML) student at Lovely Professional University. Building projects in Python, AI, IoT, and software development." />
+  <meta name="keywords" content="Manish Gupta, CSE Student, AI ML, Python, IoT, LPU, Portfolio, Developer" />
+  <meta name="author" content="Manish Gupta" />
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:title"       content="Manish Gupta | CSE Student & AI/ML Enthusiast" />
+  <meta property="og:description" content="B.Tech CSE (AI & ML) student at LPU. Building with Python, AI, IoT, and software." />
+  <meta property="og:url"         content="https://manishgupta0007-broker.github.io/portfolio/" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card"        content="summary" />
+  <meta name="twitter:title"       content="Manish Gupta | CSE Student & AI/ML Enthusiast" />
+  <meta name="twitter:description" content="B.Tech CSE (AI & ML) student at LPU. Building with Python, AI, IoT." />
+
+  <!-- JSON-LD structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Manish Gupta",
+    "jobTitle": "B.Tech CSE Student",
+    "description": "AI & ML student at Lovely Professional University, building practical projects in Python, IoT, and software development.",
+    "url": "https://manishgupta0007-broker.github.io/portfolio/",
+    "sameAs": [
+      "https://github.com/manishgupta0007-broker",
+      "https://www.linkedin.com/in/manish-gupta-244878430/"
+    ],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Lovely Professional University"
+    }
+  }
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f8ef7'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Space Grotesk,sans-serif' font-weight='700' font-size='13'%3EMG%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+
+<body>
+
+  <!-- Custom cursor (desktop only via CSS @media pointer: fine) -->
+  <div class="cursor-dot"  aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+
+      <a href="#home" class="nav-logo" aria-label="Manish Gupta — back to top">
+        Manish<span>.</span>
+      </a>
+
+      <!-- Desktop pill nav -->
+      <ul class="nav-center" role="list">
+        <li><a href="#about"     class="nav-link">About</a></li>
+        <li><a href="#skills"    class="nav-link">Skills</a></li>
+        <li><a href="#projects"  class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact"   class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a href="https://github.com/manishgupta0007-broker"
+           class="nav-github"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="GitHub profile (opens in new tab)">
+          <i class="fab fa-github" aria-hidden="true"></i>
+          <span>GitHub</span>
+        </a>
+        <button class="nav-toggle" id="nav-toggle"
+          aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-nav" id="mobile-nav" role="dialog" aria-label="Navigation menu">
+    <a href="#about"     class="m-link">About</a>
+    <a href="#skills"    class="m-link">Skills</a>
+    <a href="#projects"  class="m-link">Projects</a>
+    <a href="#education" class="m-link">Education</a>
+    <a href="#contact"   class="m-link">Contact</a>
+  </div>
+
+
+  <main>
+
+    <!-- ============================================================
+         HERO
+         ============================================================ -->
+    <section id="home" aria-label="Introduction">
+
+      <div class="hero-grid-bg"     aria-hidden="true"></div>
+      <div class="hero-mouse-glow"  aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+
+          <!-- Status pill -->
+          <div class="hero-eyebrow">
+            <div class="eyebrow-pill">
+              <span class="dot" aria-hidden="true"></span>
+              Open to internships &nbsp;·&nbsp; B.Tech CSE (AI &amp; ML) · LPU
+            </div>
+          </div>
+
+          <!-- Name -->
+          <h1 class="hero-title" aria-label="Manish Gupta">
+            <span class="hero-name-line">MANISH</span>
+            <span class="hero-name-line grad">GUPTA</span>
+          </h1>
+
+          <!-- Tagline with typing -->
+          <p class="hero-tagline">
+            <span id="typing-text" aria-live="polite">Python Developer</span>
+            <span class="sep" aria-hidden="true">·</span>
+            CSE Student
+            <span class="sep" aria-hidden="true">·</span>
+            AI &amp; ML Enthusiast
+          </p>
+
+          <!-- Description -->
+          <p class="hero-desc">
+            B.Tech CSE student specialising in <strong>AI &amp; ML</strong> at
+            Lovely Professional University. I enjoy building practical things —
+            from Python scripts to IoT prototypes — and I'm actively preparing
+            for internships and deepening my technical skills.
+          </p>
+
+          <!-- CTAs -->
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fas fa-code" aria-hidden="true"></i>
+              View Projects
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              <i class="fas fa-paper-plane" aria-hidden="true"></i>
+              Let's Connect
+            </a>
+          </div>
+
+          <!-- Social links -->
+          <div class="hero-socials">
+            <span class="social-divider">// find me</span>
+            <a href="https://github.com/manishgupta0007-broker"
+               class="social-link"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="GitHub (opens in new tab)">
+              <i class="fab fa-github" aria-hidden="true"></i> GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/manish-gupta-244878430/"
+               class="social-link"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="LinkedIn (opens in new tab)">
+              <i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Scroll hint -->
+      <div class="hero-scroll" aria-hidden="true">
+        <span>scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+
+    </section>
+
+
+    <!-- ============================================================
+         ABOUT
+         ============================================================ -->
+    <section id="about" class="section" aria-label="About me">
+      <div class="container">
+
+        <div class="about-grid">
+
+          <!-- Left: Big headline (sticky on desktop) -->
+          <div class="fade-left">
+            <span class="section-eyebrow">About</span>
+            <h2 class="about-big-text">
+              <span class="line">Building.</span>
+              <span class="line dim">Learning.</span>
+              <span class="line accent-word">Improving.</span>
+            </h2>
+          </div>
+
+          <!-- Right: Text + info blocks -->
+          <div class="about-right">
+
+            <div class="about-text fade-up">
+              <p>
+                Hey — I'm <strong>Manish Gupta</strong>, a 20-year-old
+                <strong>B.Tech CSE</strong> student from Uttar Pradesh, India, studying at
+                <strong>Lovely Professional University</strong> with a specialisation in
+                <strong>Artificial Intelligence &amp; Machine Learning</strong>.
+              </p>
+              <p>
+                I'm a hands-on learner. I enjoy writing Python, experimenting with IoT hardware
+                like the ESP32, and exploring how AI and software intersect. My major project —
+                an IoT-based health monitoring prototype — gave me real experience combining
+                hardware, embedded code, and system design.
+              </p>
+              <p>
+                Right now I'm focused on building a strong technical foundation,
+                working on meaningful projects, and preparing for internships and placements.
+                I'm always open to learning something new, collaborating, and connecting
+                with people in tech.
+              </p>
+            </div>
+
+            <!-- Info blocks -->
+            <div class="about-info-grid stagger">
+              <div class="info-block">
+                <span class="info-label">Location</span>
+                <span class="info-value">Uttar Pradesh, India</span>
+              </div>
+              <div class="info-block">
+                <span class="info-label">Education</span>
+                <span class="info-value">B.Tech CSE — AI &amp; ML
+                  <small>Lovely Professional University</small>
+                </span>
+              </div>
+              <div class="info-block">
+                <span class="info-label">Focus Areas</span>
+                <span class="info-value">AI/ML · Software · IoT</span>
+              </div>
+              <div class="info-block">
+                <span class="info-label">Status</span>
+                <span class="info-value">Student · Building &amp; Learning
+                  <small>Open to internships</small>
+                </span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         SKILLS — BENTO GRID
+         ============================================================ -->
+    <section id="skills" class="section" aria-label="Technical skills">
+      <div class="container">
+
+        <div class="fade-up">
+          <span class="section-eyebrow">Skills</span>
+          <h2 class="section-title">Technical <span class="accent">Stack</span></h2>
+          <p class="section-sub">
+            Languages, tools, and technologies I've learned, used, or actively explored.
+            No fake percentages — just real categories.
+          </p>
+        </div>
+
+        <div class="bento-grid stagger" aria-label="Skills categories">
+
+          <!-- AI / ML — Large card -->
+          <div class="bento-card bento-ai">
+            <div class="bento-icon violet"><i class="fas fa-brain" aria-hidden="true"></i></div>
+            <div class="bento-label">Specialisation</div>
+            <div class="bento-title">AI &amp; Machine Learning</div>
+            <div class="skill-tags">
+              <span class="stag stag-violet">Artificial Intelligence</span>
+              <span class="stag stag-violet">Machine Learning</span>
+              <span class="stag stag-violet">AI-oriented Projects</span>
+            </div>
+            <p class="ai-note">
+              My degree specialisation. Currently building foundational knowledge and
+              applying concepts through practical projects and coursework.
+            </p>
+          </div>
+
+          <!-- Programming -->
+          <div class="bento-card bento-prog">
+            <div class="bento-icon blue"><i class="fas fa-code" aria-hidden="true"></i></div>
+            <div class="bento-label">Programming</div>
+            <div class="bento-title">Core Languages</div>
+            <div class="skill-tags">
+              <span class="stag stag-blue">Python</span>
+              <span class="stag stag-blue">C</span>
+              <span class="stag stag-blue">C++</span>
+            </div>
+          </div>
+
+          <!-- IoT / Embedded -->
+          <div class="bento-card bento-iot">
+            <div class="bento-icon orange"><i class="fas fa-microchip" aria-hidden="true"></i></div>
+            <div class="bento-label">Hardware</div>
+            <div class="bento-title">IoT &amp; Embedded</div>
+            <div class="skill-tags">
+              <span class="stag stag-orange">ESP32</span>
+              <span class="stag stag-orange">I2C</span>
+              <span class="stag stag-orange">Bluetooth</span>
+              <span class="stag stag-orange">OLED</span>
+              <span class="stag stag-orange">MPU6050</span>
+              <span class="stag stag-orange">DS18B20</span>
+              <span class="stag stag-orange">Wokwi</span>
+              <span class="stag stag-orange">Proteus</span>
+            </div>
+          </div>
+
+          <!-- Web -->
+          <div class="bento-card bento-web">
+            <div class="bento-icon sky"><i class="fas fa-globe" aria-hidden="true"></i></div>
+            <div class="bento-label">Web</div>
+            <div class="bento-title">Web Development</div>
+            <div class="skill-tags">
+              <span class="stag stag-sky">HTML</span>
+              <span class="stag stag-sky">CSS</span>
+              <span class="stag stag-sky">JavaScript</span>
+            </div>
+          </div>
+
+          <!-- Database -->
+          <div class="bento-card bento-db">
+            <div class="bento-icon green"><i class="fas fa-database" aria-hidden="true"></i></div>
+            <div class="bento-label">Data</div>
+            <div class="bento-title">Database</div>
+            <div class="skill-tags">
+              <span class="stag stag-green">SQL</span>
+              <span class="stag stag-green">PostgreSQL</span>
+              <span class="stag stag-green">DBMS</span>
+            </div>
+          </div>
+
+          <!-- Tools — spans 2 cols + 2 rows -->
+          <div class="bento-card bento-tools">
+            <div class="bento-icon violet"><i class="fas fa-tools" aria-hidden="true"></i></div>
+            <div class="bento-label">Platforms &amp; Tools</div>
+            <div class="bento-title">Tools I Use</div>
+            <div class="skill-tags">
+              <span class="stag stag-violet">GitHub</span>
+              <span class="stag stag-violet">VS Code</span>
+              <span class="stag stag-violet">Blynk IoT</span>
+              <span class="stag stag-violet">Gemini</span>
+              <span class="stag stag-violet">Infosys Springboard</span>
+              <span class="stag stag-violet">Gamma AI</span>
+            </div>
+          </div>
+
+          <!-- CS Fundamentals — full width -->
+          <div class="bento-card bento-cs">
+            <div class="bento-icon blue"><i class="fas fa-sitemap" aria-hidden="true"></i></div>
+            <div class="bento-label">Computer Science</div>
+            <div class="bento-title">CS Fundamentals</div>
+            <div class="skill-tags">
+              <span class="stag stag-blue">OOP</span>
+              <span class="stag stag-blue">DSA basics</span>
+              <span class="stag stag-blue">Software Engineering</span>
+              <span class="stag stag-blue">SRS · DFD · UML</span>
+              <span class="stag stag-blue">Regex</span>
+              <span class="stag stag-blue">Sorting &amp; Strings</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         PROJECTS
+         ============================================================ -->
+    <section id="projects" class="section" aria-label="Projects">
+      <div class="container">
+
+        <div class="fade-up">
+          <span class="section-eyebrow">Projects</span>
+          <h2 class="section-title">What I've <span class="accent">Built</span></h2>
+          <p class="section-sub">
+            Practical work from my academic journey — built to learn, explore, and demonstrate real skills.
+          </p>
+        </div>
+
+        <!-- Featured project -->
+        <article class="project-featured fade-up" aria-label="Featured project">
+
+          <!-- Body -->
+          <div class="project-feat-body">
+
+            <div>
+              <div class="project-tags">
+                <span class="ptag ptag-amber">
+                  <i class="fas fa-flask" aria-hidden="true"></i> Student Prototype
+                </span>
+                <span class="ptag ptag-blue">IoT</span>
+                <span class="ptag ptag-violet">AI-oriented</span>
+              </div>
+
+              <h3 class="project-feat-title">
+                AI Silent Heart Attack<br />Detection System
+              </h3>
+
+              <p class="project-feat-desc">
+                An IoT-oriented health monitoring prototype built as my major college project.
+                It combines an ESP32 microcontroller with multiple sensors to collect and display
+                biometric data, with alert logic and wellness suggestions.
+              </p>
+
+              <p class="project-disclaimer">
+                ⚠️ This is an experimental student prototype — not a medical device.
+                It has not been clinically validated or approved for medical use.
+                Heart-rate values were simulated for demonstration purposes.
+              </p>
+
+              <ul class="project-feat-features" aria-label="Project features">
+                <li>ESP32 microcontroller with OLED display output</li>
+                <li>Temperature readings via DS18B20 sensor</li>
+                <li>Motion &amp; orientation data via MPU6050 (accel/gyro)</li>
+                <li>Heart-rate monitoring demo (randomised values)</li>
+                <li>Bluetooth terminal data streaming</li>
+                <li>Buzzer alert on threshold events</li>
+                <li>I2C communication protocol</li>
+                <li>Simulated &amp; tested in Wokwi and Proteus</li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="project-feat-tech" aria-label="Technologies used">
+                <span class="tech-chip">ESP32</span>
+                <span class="tech-chip">MPU6050</span>
+                <span class="tech-chip">DS18B20</span>
+                <span class="tech-chip">OLED</span>
+                <span class="tech-chip">Buzzer</span>
+                <span class="tech-chip">I2C</span>
+                <span class="tech-chip">Bluetooth</span>
+                <span class="tech-chip">Wokwi</span>
+                <span class="tech-chip">Proteus</span>
+              </div>
+
+              <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
+                <a href="https://github.com/manishgupta0007-broker/ECE-Project"
+                   class="btn btn-ghost"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="View ECE-Project on GitHub (opens in new tab)">
+                  <i class="fab fa-github" aria-hidden="true"></i>
+                  View on GitHub
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Visual panel -->
+          <div class="project-feat-visual" aria-hidden="true">
+            <div class="project-visual-inner">
+              <div class="project-visual-glow"></div>
+              <div class="project-icon-lg">❤️</div>
+              <div class="sensor-chips">
+                <div class="sensor-chip">
+                  <span class="sensor-dot blue"></span>
+                  ESP32 MCU
+                  <span class="sensor-val">Active</span>
+                </div>
+                <div class="sensor-chip">
+                  <span class="sensor-dot green"></span>
+                  DS18B20 Temp
+                  <span class="sensor-val">36.8 °C</span>
+                </div>
+                <div class="sensor-chip">
+                  <span class="sensor-dot violet"></span>
+                  MPU6050 IMU
+                  <span class="sensor-val">I2C</span>
+                </div>
+                <div class="sensor-chip">
+                  <span class="sensor-dot amber"></span>
+                  HR Demo
+                  <span class="sensor-val">Simulated</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </article>
+
+        <!-- Placeholder card -->
+        <div class="project-placeholder fade-up">
+          <i class="fas fa-plus-circle" aria-hidden="true"></i>
+          <span>More projects coming soon</span>
+          <small>// currently building &amp; learning</small>
+        </div>
+
+        <!-- GitHub CTA row -->
+        <div class="fade-up" style="margin-top:2rem; text-align:center;">
+          <a href="https://github.com/manishgupta0007-broker"
+             class="btn btn-ghost"
+             target="_blank" rel="noopener noreferrer"
+             aria-label="View all repositories on GitHub (opens in new tab)">
+            <i class="fab fa-github" aria-hidden="true"></i>
+            Explore all repositories
+            <i class="fas fa-arrow-right" style="font-size:0.75rem;" aria-hidden="true"></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         EDUCATION
+         ============================================================ -->
+    <section id="education" class="section" aria-label="Education">
+      <div class="container">
+
+        <div class="fade-up">
+          <span class="section-eyebrow">Education</span>
+          <h2 class="section-title">My <span class="accent">Background</span></h2>
+        </div>
+
+        <div class="edu-layout fade-up">
+          <div class="edu-num" aria-hidden="true">01</div>
+          <div class="edu-card">
+            <div class="edu-period">
+              <i class="fas fa-circle" style="font-size:0.45rem; vertical-align:middle; margin-right:0.4rem;" aria-hidden="true"></i>
+              Currently Enrolled
+            </div>
+            <h3 class="edu-degree">B.Tech — Computer Science &amp; Engineering</h3>
+            <p class="edu-spec">Specialisation: Artificial Intelligence &amp; Machine Learning</p>
+            <p class="edu-school">
+              <i class="fas fa-university" aria-hidden="true"></i>
+              Lovely Professional University (LPU)
+            </p>
+            <p class="edu-location">Phagwara, Punjab, India</p>
+            <div class="edu-pills">
+              <span class="edu-pill active">Ongoing</span>
+              <span class="edu-pill cgpa">CGPA: 8.02</span>
+              <span class="edu-pill">B.Tech CSE</span>
+              <span class="edu-pill">AI &amp; ML</span>
+            </div>
+            <p class="edu-coursework">
+              // Coursework: Python · C / C++ · DBMS · PostgreSQL · Software Engineering ·
+              Data Structures · OOP · Web Dev · Mathematics · Physics
+            </p>
+          </div>
+        </div>
+
+        <!-- Certifications / Activities note -->
+        <div class="fade-up" style="margin-top:3rem; max-width:620px;">
+          <div style="padding:1.5rem 1.8rem; background:var(--surface); border:1px dashed rgba(255,255,255,0.07); border-radius:var(--r);">
+            <p style="font-family:var(--font-mono); font-size:0.72rem; color:var(--t3); text-transform:uppercase; letter-spacing:0.14em; margin-bottom:0.5rem;">
+              // Certifications &amp; Activities
+            </p>
+            <p style="font-size:0.88rem; color:var(--t2); line-height:1.7;">
+              Actively learning through <strong style="color:var(--t1);">Infosys Springboard</strong> and
+              college technical coursework. Participated in technical presentations, JAM sessions,
+              programming assignments, and project documentation. Certifications will be added here
+              once completed and verified.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         CURRENTLY EXPLORING — MARQUEE
+         ============================================================ -->
+    <section id="learning" aria-label="Currently exploring">
+      <div class="container">
+        <div class="fade-up" style="margin-bottom:2.5rem;">
+          <span class="section-eyebrow">Learning</span>
+          <h2 class="section-title">Currently <span class="accent">Exploring</span></h2>
+        </div>
+      </div>
+
+      <!-- Marquee strip — full width, no container -->
+      <div class="marquee-outer" aria-label="Technologies I'm exploring">
+        <div class="marquee-track">
+
+          <!-- Row 1 — original -->
+          <div class="marquee-items" aria-hidden="false">
+            <span class="m-item highlight"><i class="fas fa-brain"></i> Artificial Intelligence</span>
+            <span class="m-separator" aria-hidden="true">✦</span>
+            <span class="m-item highlight"><i class="fas fa-robot"></i> Machine Learning</span>
+            <span class="m-separator" aria-hidden="true">✦</span>
+            <span class="m-item"><i class="fab fa-python"></i> Python</span>
+            <span class="m-separator" aria-hidden="true">✦</span>
+            <span class="m-item"><i class="fas fa-code"></i> Software Development</span>
+            <span class="m-separator" aria-hidden="true">✦</span>
+            <span class="m-item"><i class="fas fa-microchip"></i> IoT Systems</span>
+            <span class="m-separator" aria-hidden="true">✦</span>
+            <span class="m-item"><i class="fas fa-memory"></i> Embedded Systems</span>
+            <span class="m-separator" aria-hidden="true">✦</span>
+            <span class="m-item"><i class="fas fa-project-diagram"></i> Data Structures</span>
+            <span class="m-separator" aria-hidden="true">✦</span>
+            <span class="m-item"><i class="fas fa-laptop-code"></i> CS Fundamentals</span>
+            <span class="m-separator" aria-hidden="true">✦</span>
+          </div>
+
+          <!-- Row 2 — duplicate for seamless loop -->
+          <div class="marquee-items" aria-hidden="true">
+            <span class="m-item highlight"><i class="fas fa-brain"></i> Artificial Intelligence</span>
+            <span class="m-separator">✦</span>
+            <span class="m-item highlight"><i class="fas fa-robot"></i> Machine Learning</span>
+            <span class="m-separator">✦</span>
+            <span class="m-item"><i class="fab fa-python"></i> Python</span>
+            <span class="m-separator">✦</span>
+            <span class="m-item"><i class="fas fa-code"></i> Software Development</span>
+            <span class="m-separator">✦</span>
+            <span class="m-item"><i class="fas fa-microchip"></i> IoT Systems</span>
+            <span class="m-separator">✦</span>
+            <span class="m-item"><i class="fas fa-memory"></i> Embedded Systems</span>
+            <span class="m-separator">✦</span>
+            <span class="m-item"><i class="fas fa-project-diagram"></i> Data Structures</span>
+            <span class="m-separator">✦</span>
+            <span class="m-item"><i class="fas fa-laptop-code"></i> CS Fundamentals</span>
+            <span class="m-separator">✦</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         GITHUB CTA
+         ============================================================ -->
+    <section id="github-cta" aria-label="GitHub">
+      <div class="container">
+        <div class="github-banner fade-up">
+
+          <div class="github-banner-text">
+            <h2>More of my work<br />lives on GitHub.</h2>
+            <p>
+              Explore my repositories, experiments, and projects —
+              including the ECE-Project for the heart monitoring prototype.
+            </p>
+            <a href="https://github.com/manishgupta0007-broker"
+               class="btn btn-primary"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="Visit GitHub profile (opens in new tab)">
+              <i class="fab fa-github" aria-hidden="true"></i>
+              Visit GitHub
+              <i class="fas fa-arrow-right" style="font-size:0.75rem;" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="github-banner-visual" aria-hidden="true">
+            <div class="github-avatar-placeholder">MG</div>
+            <div class="github-username-display">
+              <span class="at">@</span>manishgupta0007-broker
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         CONTACT
+         ============================================================ -->
+    <section id="contact" class="section" aria-label="Contact">
+      <div class="container">
+        <div class="contact-wrapper fade-up">
+
+          <span class="contact-eyebrow">// get in touch</span>
+
+          <h2 class="contact-headline">
+            Let's build<br />
+            <span class="grad">something</span><br />
+            meaningful.
+          </h2>
+
+          <p class="contact-sub">
+            I'm always interested in learning, building, and connecting
+            with people in technology. Whether you have an internship opportunity,
+            a project idea, or just want to say hi — I'd love to hear from you.
+          </p>
+
+          <!-- Primary action buttons -->
+          <div class="contact-actions">
+            <a href="https://github.com/manishgupta0007-broker"
+               class="btn btn-primary"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="GitHub profile (opens in new tab)">
+              <i class="fab fa-github" aria-hidden="true"></i>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/manish-gupta-244878430/"
+               class="btn btn-ghost"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="LinkedIn (opens in new tab)">
+              <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+              LinkedIn
+            </a>
+            <a href="mailto:www.dost7423@gmail.com"
+               class="btn btn-ghost"
+               aria-label="Send email">
+              <i class="fas fa-envelope" aria-hidden="true"></i>
+              Email Me
+            </a>
+          </div>
+
+          <!-- Contact links row -->
+          <div class="contact-links-row">
+            <a href="https://github.com/manishgupta0007-broker"
+               class="contact-link"
+               target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github" aria-hidden="true"></i>
+              github.com/manishgupta0007-broker
+            </a>
+            <span style="color:var(--t3);" aria-hidden="true">·</span>
+            <a href="mailto:www.dost7423@gmail.com" class="contact-link">
+              <i class="fas fa-envelope" aria-hidden="true"></i>
+              www.dost7423@gmail.com
+            </a>
+            <span style="color:var(--t3);" aria-hidden="true">·</span>
+            <a href="https://www.linkedin.com/in/manish-gupta-244878430/"
+               class="contact-link"
+               target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+              LinkedIn
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-left">
+        &copy; 2026 <span>Manish Gupta</span>
+      </div>
+      <div class="footer-tagline" aria-hidden="true">
+        Built with curiosity &amp; code.
+      </div>
+      <div class="footer-right">
+        <a href="https://github.com/manishgupta0007-broker"
+           class="footer-icon"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="GitHub">
+          <i class="fab fa-github" aria-hidden="true"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/manish-gupta-244878430/"
+           class="footer-icon"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+        </a>
+        <a href="mailto:www.dost7423@gmail.com"
+           class="footer-icon"
+           aria-label="Email">
+          <i class="fas fa-envelope" aria-hidden="true"></i>
+        </a>
+        <a href="#home" class="back-top" id="back-top" aria-label="Back to top">
+          <i class="fas fa-arrow-up" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"      defer></script>
+  <script src="js/animations.js" defer></script>
+
+</body>
+</html>

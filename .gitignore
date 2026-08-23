@@ -1,0 +1,8 @@
+# Git ignore for Portfolio
+website1
+.gemini/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
