@@ -3,6 +3,77 @@
    MANISH GUPTA — PORTFOLIO 2026  |  Main JS
    ============================================================ */
 
+/* -- Particle canvas (hero background) -- */
+(function(){
+  const canvas = document.getElementById('particle-canvas');
+  if (!canvas) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const ctx = canvas.getContext('2d');
+  let W, H;
+
+  function resize(){
+    W = canvas.width  = canvas.offsetWidth;
+    H = canvas.height = canvas.offsetHeight;
+  }
+  resize();
+  window.addEventListener('resize', resize, { passive: true });
+
+  const COLORS = ['rgba(96,165,250,', 'rgba(167,139,250,', 'rgba(244,114,182,', 'rgba(34,211,238,'];
+  const COUNT  = 28;
+  const particles = [];
+
+  function Particle(){
+    this.x  = Math.random() * W;
+    this.y  = Math.random() * H;
+    this.vx = (Math.random() - 0.5) * 0.35;
+    this.vy = (Math.random() - 0.5) * 0.35;
+    this.r  = Math.random() * 1.5 + 0.5;
+    this.a  = Math.random() * 0.55 + 0.2;
+    this.col= COLORS[Math.floor(Math.random() * COLORS.length)];
+  }
+  Particle.prototype.update = function(){
+    this.x += this.vx; this.y += this.vy;
+    if (this.x < 0) this.x = W;
+    if (this.x > W) this.x = 0;
+    if (this.y < 0) this.y = H;
+    if (this.y > H) this.y = 0;
+  };
+  Particle.prototype.draw = function(){
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+    ctx.fillStyle = this.col + this.a + ')';
+    ctx.fill();
+  };
+
+  for (var i = 0; i < COUNT; i++) particles.push(new Particle());
+
+  function connect(){
+    for (var a = 0; a < particles.length; a++){
+      for (var b = a + 1; b < particles.length; b++){
+        var dx = particles[a].x - particles[b].x;
+        var dy = particles[a].y - particles[b].y;
+        var dist = Math.sqrt(dx*dx + dy*dy);
+        if (dist < 160){
+          ctx.beginPath();
+          ctx.strokeStyle = 'rgba(96,165,250,' + (0.12 * (1 - dist / 160)) + ')';
+          ctx.lineWidth = 0.5;
+          ctx.moveTo(particles[a].x, particles[a].y);
+          ctx.lineTo(particles[b].x, particles[b].y);
+          ctx.stroke();
+        }
+      }
+    }
+  }
+
+  function loop(){
+    ctx.clearRect(0, 0, W, H);
+    particles.forEach(function(p){ p.update(); p.draw(); });
+    connect();
+    requestAnimationFrame(loop);
+  }
+  loop();
+})();
+
 /* -- Scroll progress -- */
 (function(){
   const bar = document.getElementById('scroll-progress');

@@ -38,6 +38,14 @@
 <div class="cursor-dot"  aria-hidden="true"></div>
 <div class="cursor-ring" aria-hidden="true"></div>
 
+<!-- Page-wide aurora (fixed, shows through all sections) -->
+<div class="page-aurora" aria-hidden="true">
+  <div class="pa-blob pa-1"></div>
+  <div class="pa-blob pa-2"></div>
+  <div class="pa-blob pa-3"></div>
+  <div class="pa-blob pa-4"></div>
+</div>
+
 <!-- NAV -->
 <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
   <div class="nav-inner">
@@ -75,6 +83,18 @@
 
 <!-- ── HERO ─────────────────────────────────────────────── -->
 <section id="home" aria-label="Introduction">
+
+  <!-- Hero-specific intense blobs -->
+  <div class="hero-blobs" aria-hidden="true">
+    <div class="hblob hb1"></div>
+    <div class="hblob hb2"></div>
+    <div class="hblob hb3"></div>
+    <div class="hblob hb4"></div>
+  </div>
+
+  <!-- Particle canvas -->
+  <canvas class="particle-canvas" id="particle-canvas" aria-hidden="true"></canvas>
+
   <div class="container">
     <div class="hero-inner">
 
