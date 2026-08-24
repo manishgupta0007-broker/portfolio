@@ -1,30 +1,16 @@
 'use strict';
-/* ============================================================
-   MANISH GUPTA — PORTFOLIO 2026
-   IntersectionObserver Scroll Animations
-   ============================================================ */
-
-(function initScrollAnimations() {
-  // Skip if reduced motion
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    document.querySelectorAll('.fade-up, .fade-in, .fade-left, .fade-right, .stagger')
-      .forEach(function (el) { el.classList.add('visible'); });
+(function(){
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    document.querySelectorAll('.fade-up,.fade-in,.fade-left,.fade-right,.stagger')
+      .forEach(function(el){ el.classList.add('visible'); });
     return;
   }
-
-  var observer = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
-      }
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting){ e.target.classList.add('visible'); obs.unobserve(e.target); }
     });
-  }, {
-    root: null,
-    rootMargin: '0px 0px -55px 0px',
-    threshold: 0.08,
-  });
+  },{ root:null, rootMargin:'0px 0px -55px 0px', threshold:0.08 });
 
-  document.querySelectorAll('.fade-up, .fade-in, .fade-left, .fade-right, .stagger')
-    .forEach(function (el) { observer.observe(el); });
+  document.querySelectorAll('.fade-up,.fade-in,.fade-left,.fade-right,.stagger')
+    .forEach(function(el){ obs.observe(el); });
 })();
