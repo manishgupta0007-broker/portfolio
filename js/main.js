@@ -84,7 +84,7 @@
   }, { passive: true });
 })();
 
-/* -- Custom cursor -- */
+/* -- Custom cursor & Interactive Hovering -- */
 (function(){
   const dot  = document.querySelector('.cursor-dot');
   const ring = document.querySelector('.cursor-ring');
@@ -98,14 +98,16 @@
     mx = e.clientX; my = e.clientY;
     dot.style.transform = 'translate(' + mx + 'px,' + my + 'px)';
   });
+
   (function loop(){
-    rx = lerp(rx, mx, 0.10);
-    ry = lerp(ry, my, 0.10);
+    rx = lerp(rx, mx, 0.12);
+    ry = lerp(ry, my, 0.12);
     ring.style.transform = 'translate(' + rx + 'px,' + ry + 'px)';
     requestAnimationFrame(loop);
   })();
 
-  document.querySelectorAll('a,button,[role="button"],.info-item,.project-card,.chip,.m-tag').forEach(function(el){
+  const interactives = 'a,button,[role="button"],.nav-link,.m-link,.project-card,.project-secondary,.chip,.m-tag,.info-item';
+  document.querySelectorAll(interactives).forEach(function(el){
     el.addEventListener('mouseenter', function(){ ring.classList.add('hovered'); });
     el.addEventListener('mouseleave', function(){ ring.classList.remove('hovered'); });
   });
@@ -159,7 +161,7 @@
       l.addEventListener('click', function(){
         mobileM.classList.remove('open');
         toggle.classList.remove('open');
-        toggle.setAttribute('aria-expanded', false);
+        toggle.setAttribute('aria-expanded', 'false');
         document.body.style.overflow = '';
       });
     });
@@ -171,9 +173,9 @@
   const el = document.getElementById('typing-text');
   if (!el) return;
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-    el.textContent = 'Python Developer'; return;
+    el.textContent = 'B.Tech CSE Student'; return;
   }
-  const words = ['Python Developer','AI / ML Learner','IoT Explorer','Problem Solver','CSE Student'];
+  const words = ['B.Tech CSE Student', 'Software Developer', 'AI / ML Enthusiast', 'Web Developer', 'IoT Explorer'];
   let wi=0, ci=0, del=false, paused=false;
   const TS=85, DS=48, HOLD=1900, PAUSE=420;
   function tick(){
