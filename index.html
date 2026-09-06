@@ -4,17 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Manish Gupta | AI/ML &amp; Software Developer</title>
-  <meta name="description" content="Portfolio of Manish Gupta, an AI/ML &amp; Software Developer and B.Tech CSE student building practical intelligent systems." />
+  <meta name="description" content="Portfolio of Manish Gupta, an AI/ML &amp; Software Developer building practical intelligent systems." />
   
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Manish Gupta | AI/ML &amp; Software Developer" />
-  <meta property="og:description" content="Portfolio of Manish Gupta, an AI/ML &amp; Software Developer and B.Tech CSE student." />
-  
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0a0a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f5f5f5' font-family='sans-serif' font-weight='600' font-size='14'%3EMG%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2308090D'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%2322D3EE' font-family='sans-serif' font-weight='600' font-size='14'%3EMG%3C/text%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 
   <link rel="stylesheet" href="css/style.css" />
@@ -22,166 +18,201 @@
 </head>
 <body>
 
+<!-- Live Animated Background -->
+<canvas id="ambient-canvas"></canvas>
+
 <!-- Navigation -->
 <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
-  <div class="nav-container">
-    <a href="#home" class="nav-logo">Manish Gupta.</a>
+  <div class="container nav-container">
+    <a href="#home" class="nav-logo">
+      <span class="nav-logo-dot"></span>
+      Manish Gupta
+    </a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
       <i class="fas fa-bars"></i>
     </button>
     <div class="nav-links">
       <a href="#about" class="nav-link">About</a>
-      <a href="#skills" class="nav-link">Skills</a>
       <a href="#projects" class="nav-link">Projects</a>
-      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#skills" class="nav-link">Skills</a>
       <a href="#contact" class="nav-link">Contact</a>
-      <a href="assets/Manish_Gupta_CV.pdf" class="btn btn-secondary" style="padding: 0.4rem 1rem; font-size: 0.85rem;" download="Manish_Gupta_CV.pdf">Resume</a>
+      <a href="assets/Manish_Gupta_CV.pdf" class="btn btn-secondary" style="padding: 0.5rem 1.25rem; font-size: 0.85rem;" download="Manish_Gupta_CV.pdf">Resume</a>
     </div>
   </div>
 </nav>
 
 <!-- Mobile Navigation -->
 <div class="mobile-nav" id="mobile-nav">
-  <a href="#about" class="m-link">About</a>
-  <a href="#skills" class="m-link">Skills</a>
-  <a href="#projects" class="m-link">Projects</a>
-  <a href="#experience" class="m-link">Experience</a>
-  <a href="#contact" class="m-link">Contact</a>
-  <a href="assets/Manish_Gupta_CV.pdf" class="m-link" download="Manish_Gupta_CV.pdf">Download Resume</a>
+  <a href="#about" class="m-link nav-link">About</a>
+  <a href="#projects" class="m-link nav-link">Projects</a>
+  <a href="#skills" class="m-link nav-link">Skills</a>
+  <a href="#contact" class="m-link nav-link">Contact</a>
+  <a href="assets/Manish_Gupta_CV.pdf" class="btn btn-primary" download="Manish_Gupta_CV.pdf" style="text-align:center;">Download Resume</a>
 </div>
 
 <main>
   <!-- Hero Section -->
-  <section id="home" class="hero fade-up" aria-label="Introduction">
-    <div class="container">
-      <div class="hero-status">
-        <span class="hero-status-dot"></span>
-        Open to Internships
+  <section id="home" class="hero" aria-label="Introduction">
+    <div class="container hero-grid">
+      <div class="hero-content fade-up">
+        <div class="hero-status">
+          <span class="hero-status-ping"></span>
+          OPEN TO INTERNSHIPS
+        </div>
+        <h1 class="hero-title">MANISH<br/>GUPTA</h1>
+        <h2 class="hero-role text-gradient">AI/ML &amp; Software Developer</h2>
+        <p class="hero-desc">
+          I build practical software, AI/ML systems, and intelligent applications.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            VIEW PROJECTS <i class="fas fa-arrow-right btn-icon"></i>
+          </a>
+          <a href="assets/Manish_Gupta_CV.pdf" class="btn btn-secondary" download="Manish_Gupta_CV.pdf">
+            DOWNLOAD RESUME
+          </a>
+          <div class="hero-social">
+            <a href="https://github.com/manishgupta0007-broker" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/manish-gupta-b444b6432" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
       </div>
-      <h1 class="hero-title">Manish Gupta</h1>
-      <h2 class="hero-role">AI/ML &amp; Software Developer</h2>
-      <p class="hero-desc">
-        B.Tech CSE (AI &amp; ML) student building practical software, AI/ML systems, and intelligent applications.
-      </p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary">View Projects</a>
-        <a href="assets/Manish_Gupta_CV.pdf" class="btn btn-secondary" download="Manish_Gupta_CV.pdf">
-          <i class="fas fa-download"></i> Download Resume
-        </a>
+      <div class="hero-visual fade-left">
+        <div class="hero-visual-core"></div>
       </div>
     </div>
   </section>
 
   <!-- About Section -->
-  <section id="about" class="section fade-up" aria-label="About me">
-    <div class="container">
-      <h2 class="section-title">About Me</h2>
-      <div class="about-grid">
+  <section id="about" class="section" aria-label="About">
+    <div class="container about-grid">
+      <div class="about-visual fade-right">
+        01
+      </div>
+      <div class="about-content fade-up">
+        <span class="section-label">01 // Identity</span>
+        <h2 class="section-title">About Me</h2>
         <div class="about-text">
           <p>
-            I am a B.Tech Computer Science and Engineering student specializing in Artificial Intelligence &amp; Machine Learning at Lovely Professional University.
+            I am a <strong>B.Tech CSE (AI &amp; ML)</strong> student at <strong>Lovely Professional University</strong> (CGPA: 8.02).
           </p>
           <p>
-            My focus is on software development, AI/ML, and building practical systems that solve real problems. I approach engineering with a learning mindset and strive to build clean, maintainable, and effective solutions.
-          </p>
-          <p>
-            Currently, I am expanding my technical foundations through hands-on projects, participating in hackathons, and seeking internship opportunities where I can contribute and grow.
+            I focus on bridging the gap between theoretical machine learning and practical software engineering. My work involves designing algorithms, developing intelligent backend systems, and integrating hardware with modern web technologies.
           </p>
         </div>
-        <div class="about-details">
-          <!-- Optional area if needed -->
+        
+        <div class="about-stats">
+          <div class="stat-item">
+            <h4>B.Tech CSE (AI &amp; ML)</h4>
+            <p class="text-gradient">Lovely Professional University</p>
+          </div>
+          <div class="stat-item">
+            <h4>CGPA: 8.02</h4>
+            <p>Class of 2029</p>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- What I Build Section -->
-  <section id="what-i-build" class="section fade-up" aria-label="What I Build">
+  <!-- What I Build -->
+  <section id="what-i-build" class="section" aria-label="What I Build">
     <div class="container">
+      <span class="section-label">02 // Domains</span>
       <h2 class="section-title">What I Build</h2>
-      <p class="section-subtitle">Core areas of focus and development.</p>
+      <p class="section-desc">Engineering intelligent systems across multiple technical domains.</p>
       
       <div class="build-grid">
-        <div class="build-card">
+        <div class="build-card bc-1 fade-up">
+          <span class="build-num">01</span>
           <i class="fas fa-brain build-icon"></i>
           <h3 class="build-title">AI / ML</h3>
-          <p class="build-desc">Machine learning models and data processing pipelines for intelligent applications.</p>
+          <p class="build-desc">Developing predictive models, data processing pipelines, and integrating intelligent algorithms into functional applications.</p>
         </div>
-        <div class="build-card">
+        <div class="build-card bc-2 fade-up">
+          <span class="build-num">02</span>
           <i class="fas fa-code build-icon"></i>
           <h3 class="build-title">Software Development</h3>
-          <p class="build-desc">Backend logic, scripts, and algorithms using Python, C, and C++.</p>
+          <p class="build-desc">Engineering robust backend logic, algorithms, and system integrations using C, C++, and Python.</p>
         </div>
-        <div class="build-card">
+        <div class="build-card bc-3 fade-up">
+          <span class="build-num">03</span>
           <i class="fas fa-window-maximize build-icon"></i>
           <h3 class="build-title">Web Development</h3>
-          <p class="build-desc">Responsive and functional frontends built with modern web standards.</p>
+          <p class="build-desc">Creating responsive, high-performance web interfaces and architectures using modern web standards.</p>
         </div>
-        <div class="build-card">
+        <div class="build-card bc-4 fade-up">
+          <span class="build-num">04</span>
           <i class="fas fa-microchip build-icon"></i>
           <h3 class="build-title">IoT / Intelligent Systems</h3>
-          <p class="build-desc">Hardware-software integration using microcontrollers and sensor data.</p>
+          <p class="build-desc">Bridging hardware and software with microcontroller programming (ESP32) and real-time telemetry.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Skills Section -->
-  <section id="skills" class="section fade-up" aria-label="Technical skills">
+  <!-- Skills -->
+  <section id="skills" class="section" aria-label="Skills">
     <div class="container">
-      <h2 class="section-title">Technical Skills</h2>
-      <p class="section-subtitle">Technologies and concepts I work with.</p>
+      <span class="section-label">03 // Technical Arsenal</span>
+      <h2 class="section-title">Skills &amp; Technologies</h2>
+      <p class="section-desc">The core technologies I use to design, build, and deploy systems.</p>
 
       <div class="skills-grid">
-        <div class="skill-category">
-          <h3 class="skill-category-title">Languages</h3>
+        <div class="skill-category fade-up">
+          <h3 class="skill-title">Languages</h3>
           <div class="skill-list">
-            <span class="skill-tag">C</span>
-            <span class="skill-tag">C++</span>
-            <span class="skill-tag">Python</span>
-            <span class="skill-tag">JavaScript</span>
+            <div class="skill-item">C</div>
+            <div class="skill-item">C++</div>
+            <div class="skill-item">Python</div>
+            <div class="skill-item">JavaScript</div>
           </div>
         </div>
-        <div class="skill-category">
-          <h3 class="skill-category-title">Web</h3>
+
+        <div class="skill-category fade-up">
+          <h3 class="skill-title">Web</h3>
           <div class="skill-list">
-            <span class="skill-tag">HTML</span>
-            <span class="skill-tag">CSS</span>
-            <span class="skill-tag">JavaScript</span>
+            <div class="skill-item">HTML</div>
+            <div class="skill-item">CSS</div>
+            <div class="skill-item">JavaScript</div>
           </div>
         </div>
-        <div class="skill-category">
-          <h3 class="skill-category-title">AI / ML</h3>
+
+        <div class="skill-category fade-up">
+          <h3 class="skill-title">AI / ML</h3>
           <div class="skill-list">
-            <span class="skill-tag">Machine Learning</span>
-            <span class="skill-tag">Data Processing</span>
-            <span class="skill-tag">Model Development</span>
+            <div class="skill-item">Machine Learning</div>
+            <div class="skill-item">Data Processing</div>
+            <div class="skill-item">Model Development</div>
           </div>
         </div>
-        <div class="skill-category">
-          <h3 class="skill-category-title">Database</h3>
+
+        <div class="skill-category fade-up">
+          <h3 class="skill-title">Database</h3>
           <div class="skill-list">
-            <span class="skill-tag">SQL</span>
-            <span class="skill-tag">MySQL</span>
-            <span class="skill-tag">PostgreSQL</span>
+            <div class="skill-item">SQL</div>
+            <div class="skill-item">MySQL</div>
+            <div class="skill-item">PostgreSQL</div>
           </div>
         </div>
-        <div class="skill-category">
-          <h3 class="skill-category-title">Core CS</h3>
+
+        <div class="skill-category fade-up">
+          <h3 class="skill-title">Core CS</h3>
           <div class="skill-list">
-            <span class="skill-tag">DSA</span>
-            <span class="skill-tag">OOP</span>
-            <span class="skill-tag">DBMS</span>
-            <span class="skill-tag">Operating Systems</span>
+            <div class="skill-item">Data Structures &amp; Algorithms</div>
+            <div class="skill-item">Object-Oriented Programming</div>
+            <div class="skill-item">DBMS</div>
+            <div class="skill-item">Operating Systems</div>
           </div>
         </div>
-        <div class="skill-category">
-          <h3 class="skill-category-title">Tools</h3>
+
+        <div class="skill-category fade-up">
+          <h3 class="skill-title">Tools &amp; Hardware</h3>
           <div class="skill-list">
-            <span class="skill-tag">Git</span>
-            <span class="skill-tag">GitHub</span>
-            <span class="skill-tag">VS Code</span>
-            <span class="skill-tag">IoT / ESP32</span>
+            <div class="skill-item">Git &amp; GitHub</div>
+            <div class="skill-item">VS Code</div>
+            <div class="skill-item">IoT / ESP32</div>
+            <div class="skill-item">Sensors</div>
           </div>
         </div>
       </div>
@@ -189,222 +220,218 @@
   </section>
 
   <!-- Projects Section -->
-  <section id="projects" class="section fade-up" aria-label="Projects">
+  <section id="projects" class="section" aria-label="Projects">
     <div class="container">
-      <h2 class="section-title">Projects</h2>
-      <p class="section-subtitle">Selected engineering and development work.</p>
+      <span class="section-label">04 // Selected Work</span>
+      <h2 class="section-title">Featured Projects</h2>
+      <p class="section-desc">A curated selection of my engineering work.</p>
 
-      <div class="project-list">
-        
-        <!-- Featured Project -->
-        <article class="project-card">
-          <div class="project-content">
-            <h3 class="project-title">AI Silent Heart Attack Detection System</h3>
-            <p class="project-desc">
-              An AI-assisted system designed to analyze sensor data and identify potential cardiac risk indicators. Built with a user-oriented interface to present health-related outputs effectively.
-            </p>
-            <div class="project-tech">
-              <span class="skill-tag">HTML</span>
-              <span class="skill-tag">CSS</span>
-              <span class="skill-tag">JavaScript</span>
-              <span class="skill-tag">C</span>
-            </div>
-            <div class="project-actions">
-              <a href="https://github.com/manishgupta0007-broker/ECE-Project" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-github"></i> GitHub
-              </a>
-            </div>
+      <!-- Featured Project -->
+      <article class="featured-project fade-up">
+        <div class="fp-content">
+          <span class="fp-kicker">PROJECT 01</span>
+          <h3 class="fp-title">AI Silent Heart Attack Detection System</h3>
+          <p class="fp-desc">
+            An AI-assisted system designed to analyze sensor data and identify potential cardiac risk indicators. Built with a user-oriented interface to present health-related outputs effectively.
+          </p>
+          <div class="tech-tags">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">C</span>
           </div>
-          <div class="project-visual">
-            <i class="fas fa-heartbeat project-placeholder"></i>
+          <div class="fp-actions">
+            <a href="https://github.com/manishgupta0007-broker/ECE-Project" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github"></i> GITHUB
+            </a>
+          </div>
+        </div>
+        <!-- Gradient Placeholder for Screenshot -->
+        <div class="fp-visual">
+          <i class="fas fa-heartbeat fp-visual-placeholder"></i>
+        </div>
+      </article>
+
+      <!-- Grid Projects -->
+      <div class="projects-grid">
+        <article class="project-card fade-up">
+          <span class="fp-kicker">PROJECT 02</span>
+          <h3 class="pc-title">TermUI</h3>
+          <p class="pc-desc">TypeScript/JavaScript framework for building interactive terminal interfaces.</p>
+          <div class="tech-tags">
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">JSX</span>
+          </div>
+          <div class="pc-actions">
+            <a href="https://github.com/manishgupta0007-broker/TermUI" class="btn btn-secondary btn-icon" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
           </div>
         </article>
 
-        <div class="project-grid">
-          <!-- TermUI -->
-          <article class="project-card-small">
-            <h3 class="project-title">TermUI</h3>
-            <p class="project-desc">
-              TypeScript/JavaScript framework for building interactive terminal interfaces.
-            </p>
-            <div class="project-tech">
-              <span class="skill-tag">TypeScript</span>
-              <span class="skill-tag">JavaScript</span>
-              <span class="skill-tag">JSX</span>
-            </div>
-            <a href="https://github.com/manishgupta0007-broker/TermUI" class="btn btn-secondary" style="margin-top: auto; align-self: flex-start;" target="_blank" rel="noopener noreferrer">
-              <i class="fab fa-github"></i> GitHub
+        <article class="project-card fade-up">
+          <span class="fp-kicker">PROJECT 03</span>
+          <h3 class="pc-title">EmoSync</h3>
+          <p class="pc-desc">IoT wearable platform with real-time telemetry and medical data visualization.</p>
+          <div class="tech-tags">
+            <span class="tech-tag">ESP32</span>
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">WebSocket</span>
+            <span class="tech-tag">IoT</span>
+          </div>
+          <div class="pc-actions">
+            <a href="https://github.com/manishgupta0007-broker/EmoSync" class="btn btn-secondary btn-icon" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <i class="fab fa-github"></i>
             </a>
-          </article>
+          </div>
+        </article>
 
-          <!-- EmoSync -->
-          <article class="project-card-small">
-            <h3 class="project-title">EmoSync</h3>
-            <p class="project-desc">
-              IoT wearable platform with real-time telemetry and medical data visualization.
-            </p>
-            <div class="project-tech">
-              <span class="skill-tag">ESP32</span>
-              <span class="skill-tag">React</span>
-              <span class="skill-tag">WebSocket</span>
-              <span class="skill-tag">IoT</span>
-            </div>
-            <a href="https://github.com/manishgupta0007-broker/EmoSync" class="btn btn-secondary" style="margin-top: auto; align-self: flex-start;" target="_blank" rel="noopener noreferrer">
-              <i class="fab fa-github"></i> GitHub
+        <article class="project-card fade-up">
+          <span class="fp-kicker">PROJECT 04</span>
+          <h3 class="pc-title">Personal Portfolio</h3>
+          <p class="pc-desc">Responsive developer portfolio showcasing projects, skills, and achievements.</p>
+          <div class="tech-tags">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">JavaScript</span>
+          </div>
+          <div class="pc-actions">
+            <a href="https://github.com/manishgupta0007-broker/portfolio" class="btn btn-secondary btn-icon" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <i class="fab fa-github"></i>
             </a>
-          </article>
-
-          <!-- Portfolio -->
-          <article class="project-card-small">
-            <h3 class="project-title">Personal Portfolio</h3>
-            <p class="project-desc">
-              Responsive developer portfolio showcasing projects, skills, and achievements.
-            </p>
-            <div class="project-tech">
-              <span class="skill-tag">HTML</span>
-              <span class="skill-tag">CSS</span>
-              <span class="skill-tag">JavaScript</span>
-            </div>
-            <div style="display: flex; gap: 0.5rem; margin-top: auto;">
-              <a href="https://github.com/manishgupta0007-broker/portfolio" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-github"></i>
-              </a>
-              <a href="https://manishgupta0007-broker.github.io/portfolio/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
-                Live Demo
-              </a>
-            </div>
-          </article>
-        </div>
-
+            <a href="https://manishgupta0007-broker.github.io/portfolio/" class="btn btn-secondary btn-icon" target="_blank" rel="noopener noreferrer" aria-label="Live Demo">
+              <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
   <!-- Achievements & Certifications -->
-  <section id="experience" class="section fade-up" aria-label="Achievements and Certifications">
+  <section id="achievements" class="section" aria-label="Achievements">
     <div class="container">
-      <h2 class="section-title">Achievements &amp; Certifications</h2>
-      <p class="section-subtitle">Recognition and continuous learning.</p>
-
+      <span class="section-label">05 // Recognition</span>
+      <h2 class="section-title">Achievements &amp; Certs</h2>
+      
       <div class="achievements-grid">
-        <div class="achievement-card">
-          <h3 style="color: var(--accent); font-size: 0.85rem; letter-spacing: 0.05em; margin-bottom: 0.5rem; text-transform: uppercase;">Top 30 Teams</h3>
-          <h3 style="font-size: 1.25rem;">Code-A-Haunt 3.0 Hackathon</h3>
-          <p style="margin-top: 0.5rem;">
+        <div class="highlight-card fade-up">
+          <span class="highlight-kicker">HACKATHON ACHIEVEMENT</span>
+          <h3 class="highlight-title text-gradient">TOP 30 TEAMS</h3>
+          <p style="color: var(--text-main); font-size: 1.1rem; margin-bottom: 1rem;">Code-A-Haunt 3.0</p>
+          <p style="color: var(--text-muted); line-height: 1.6;">
             Secured a spot in the Top 30 teams at a national-level inter-university hackathon organized by Coding Blocks.
           </p>
         </div>
 
-        <div class="achievement-card">
-          <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">Certifications</h3>
-          <div class="cert-list">
-            <div class="cert-item">
-              <i class="fas fa-certificate cert-icon"></i>
-              <span>Advanced Python Programming</span>
-            </div>
-            <div class="cert-item">
-              <i class="fas fa-shield-alt cert-icon"></i>
-              <span>Cybersecurity</span>
-            </div>
-            <div class="cert-item">
-              <i class="fas fa-clock cert-icon"></i>
-              <span>Time Management</span>
-            </div>
+        <div class="timeline fade-up">
+          <div class="timeline-item">
+            <h3 class="tl-title">Advanced Python Programming</h3>
+            <p class="tl-org">Verified Certification</p>
+          </div>
+          <div class="timeline-item">
+            <h3 class="tl-title">Cybersecurity</h3>
+            <p class="tl-org">Verified Certification</p>
+          </div>
+          <div class="timeline-item">
+            <h3 class="tl-title">Time Management</h3>
+            <p class="tl-org">Verified Certification</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Education & Learning -->
-  <section id="education" class="section fade-up" aria-label="Education">
+  <!-- Education -->
+  <section id="education" class="section" aria-label="Education">
     <div class="container">
+      <span class="section-label">06 // Academic Background</span>
       <h2 class="section-title">Education</h2>
-      
-      <div class="edu-list" style="margin-bottom: 3rem;">
-        <div class="edu-item">
-          <div class="edu-meta">2025 - 2029 (Expected)</div>
-          <div>
-            <h3 class="edu-degree">B.Tech Computer Science and Engineering (AI &amp; ML)</h3>
-            <p class="edu-school">Lovely Professional University ?" Punjab, India</p>
-            <span class="skill-tag">CGPA: 8.02</span>
-          </div>
-        </div>
-        <div class="edu-item">
-          <div class="edu-meta">Class of 2025</div>
-          <div>
-            <h3 class="edu-degree">Class XII (PCM)</h3>
-            <p class="edu-school">Heritage Academy ?" Gorakhpur, UP</p>
-            <span class="skill-tag">67%</span>
-          </div>
-        </div>
-        <div class="edu-item">
-          <div class="edu-meta">Class of 2023</div>
-          <div>
-            <h3 class="edu-degree">Class X</h3>
-            <p class="edu-school">Army Public School ?" Gorakhpur, UP</p>
-            <span class="skill-tag">87%</span>
-          </div>
-        </div>
-      </div>
 
-      <h3 class="section-title" style="font-size: 1.5rem; margin-bottom: 1rem;">Currently Learning</h3>
-      <div class="learning-list">
-        <div class="learning-item"><i class="fas fa-arrow-right"></i> Data Structures &amp; Algorithms</div>
-        <div class="learning-item"><i class="fas fa-arrow-right"></i> Machine Learning</div>
-        <div class="learning-item"><i class="fas fa-arrow-right"></i> Backend Development</div>
-        <div class="learning-item"><i class="fas fa-arrow-right"></i> REST APIs</div>
-        <div class="learning-item"><i class="fas fa-arrow-right"></i> SQL</div>
-        <div class="learning-item"><i class="fas fa-arrow-right"></i> Git &amp; GitHub</div>
+      <div class="timeline fade-up" style="max-width: 800px; margin-top: 3rem;">
+        <div class="timeline-item">
+          <h3 class="tl-title text-gradient">B.Tech Computer Science and Engineering (AI &amp; ML)</h3>
+          <p class="tl-org">Lovely Professional University</p>
+          <p class="tl-meta">2025 – 2029 (Expected) | CGPA: 8.02</p>
+        </div>
+        <div class="timeline-item">
+          <h3 class="tl-title">Class XII (PCM)</h3>
+          <p class="tl-org">Heritage Academy</p>
+          <p class="tl-meta">Graduated 2025 | 67%</p>
+        </div>
+        <div class="timeline-item">
+          <h3 class="tl-title">Class X</h3>
+          <p class="tl-org">Army Public School</p>
+          <p class="tl-meta">Graduated 2023 | 87%</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Contact -->
-  <section id="contact" class="section fade-up" aria-label="Contact">
+  <!-- Currently Learning -->
+  <section id="learning" class="section" aria-label="Currently Learning">
     <div class="container">
-      <h2 class="section-title">Contact</h2>
-      <p class="section-subtitle">Let's build something meaningful.</p>
+      <span class="section-label">07 // Continuous Growth</span>
+      <h2 class="section-title">Currently Learning</h2>
+      
+      <div class="learning-flow fade-up">
+        <span class="lf-item">DATA STRUCTURES</span>
+        <i class="fas fa-chevron-right lf-arrow"></i>
+        <span class="lf-item">MACHINE LEARNING</span>
+        <i class="fas fa-chevron-right lf-arrow"></i>
+        <span class="lf-item">BACKEND DEVELOPMENT</span>
+        <i class="fas fa-chevron-right lf-arrow"></i>
+        <span class="lf-item">REST APIs</span>
+        <i class="fas fa-chevron-right lf-arrow"></i>
+        <span class="lf-item">SQL</span>
+      </div>
+    </div>
+  </section>
 
-      <div class="contact-grid">
-        <div class="contact-info">
-          <p>
-            I am actively looking for internship opportunities and open to discussing projects or collaborations. Feel free to reach out.
-          </p>
-          <div class="contact-links">
-            <a href="mailto:manishtechie007@gmail.com" class="contact-link">
-              <i class="fas fa-envelope"></i> manishtechie007@gmail.com
-            </a>
-            <a href="https://github.com/manishgupta0007-broker" class="contact-link" target="_blank" rel="noopener noreferrer">
-              <i class="fab fa-github"></i> github.com/manishgupta0007-broker
-            </a>
-            <a href="https://www.linkedin.com/in/manish-gupta-b444b6432" class="contact-link" target="_blank" rel="noopener noreferrer">
-              <i class="fab fa-linkedin"></i> LinkedIn
-            </a>
-          </div>
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section" aria-label="Contact">
+    <div class="container contact-grid">
+      <div class="contact-left fade-up">
+        <span class="section-label">08 // Connect</span>
+        <h2 class="contact-title text-gradient">LET'S BUILD<br/>SOMETHING<br/>MEANINGFUL.</h2>
+        <p class="contact-info">
+          Actively looking for internship opportunities and open to discussing projects or collaborations.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:manishtechie007@gmail.com" class="cl-item">
+            <i class="fas fa-envelope"></i> manishtechie007@gmail.com
+          </a>
+          <a href="https://github.com/manishgupta0007-broker" class="cl-item" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-github"></i> github.com/manishgupta0007-broker
+          </a>
+          <a href="https://www.linkedin.com/in/manish-gupta-b444b6432" class="cl-item" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-linkedin-in"></i> LinkedIn
+          </a>
         </div>
-        
-        <form class="contact-form" onsubmit="event.preventDefault(); document.getElementById('form-success').style.display = 'block'; this.reset();">
+      </div>
+      
+      <div class="contact-right fade-left">
+        <form class="contact-form" onsubmit="event.preventDefault(); this.innerHTML = '<h3 style=\'color: var(--cyan);\'>Message Sent</h3><p style=\'color: var(--text-muted);\'>Thank you for reaching out. (Frontend-only prototype)</p>';">
           <div class="form-group">
-            <label class="form-label" for="name">Name</label>
-            <input type="text" id="name" class="form-input" placeholder="Your name" required />
-          </div>
-          <div class="form-group">
-            <label class="form-label" for="email">Email</label>
-            <input type="email" id="email" class="form-input" placeholder="your.email@example.com" required />
+            <label class="form-label" for="name">NAME</label>
+            <input type="text" id="name" class="form-input" required />
           </div>
           <div class="form-group">
-            <label class="form-label" for="subject">Subject</label>
-            <input type="text" id="subject" class="form-input" placeholder="Subject" required />
+            <label class="form-label" for="email">EMAIL</label>
+            <input type="email" id="email" class="form-input" required />
           </div>
           <div class="form-group">
-            <label class="form-label" for="message">Message</label>
-            <textarea id="message" class="form-textarea" placeholder="Your message..." required></textarea>
+            <label class="form-label" for="subject">SUBJECT</label>
+            <input type="text" id="subject" class="form-input" required />
           </div>
-          <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Send Message</button>
-          <div id="form-success" class="form-success-msg">
-            Thank you for your message! (Frontend-only placeholder)
+          <div class="form-group">
+            <label class="form-label" for="message">MESSAGE</label>
+            <textarea id="message" class="form-textarea" required></textarea>
           </div>
+          <button type="submit" class="btn btn-primary" style="align-self: flex-start; margin-top: 1rem;">
+            SEND MESSAGE
+          </button>
         </form>
       </div>
     </div>
@@ -412,23 +439,21 @@
 
 </main>
 
+<!-- Footer -->
 <footer class="footer" role="contentinfo">
-  <div class="container">
-    <div class="footer-content">
-      <div>
-        <strong>Manish Gupta</strong> &copy; 2026<br />
-        <span style="font-size: 0.8rem;">AI/ML &amp; Software Developer</span>
-      </div>
-      <div class="footer-links">
-        <a href="https://github.com/manishgupta0007-broker" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/manish-gupta-b444b6432" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
-        <a href="mailto:manishtechie007@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-      </div>
+  <div class="container footer-content">
+    <div class="footer-left">
+      <h4>MANISH GUPTA</h4>
+      <p>AI/ML &amp; SOFTWARE DEVELOPER</p>
+    </div>
+    <div class="footer-social">
+      <a href="https://github.com/manishgupta0007-broker" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/manish-gupta-b444b6432" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+      <a href="mailto:manishtechie007@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
     </div>
   </div>
 </footer>
 
 <script src="js/main.js" defer></script>
-<script src="js/animations.js" defer></script>
 </body>
 </html>
