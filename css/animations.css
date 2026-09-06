@@ -1,27 +1,24 @@
-.fade-up,.fade-in,.fade-left,.fade-right,.stagger>*{
-  opacity:0;transition-property:opacity,transform;
-  transition-duration:.65s;transition-timing-function:cubic-bezier(0.25,0.46,0.45,0.94);
+﻿/* ============================================================
+   Minimal Animations
+   ============================================================ */
+
+/* Initial states for scroll reveal */
+.fade-up {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
 }
-.fade-up   { transform: translateY(24px); }
-.fade-in   { transform: translateY(0); }
-.fade-left { transform: translateX(-24px); }
-.fade-right{ transform: translateX(24px); }
-.stagger>* { transform: translateY(16px); }
 
-.fade-up.visible,.fade-in.visible,.fade-left.visible,
-.fade-right.visible,.stagger.visible>*{opacity:1;transform:translate(0,0)}
+/* Final visible states */
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
 
-.stagger.visible>*:nth-child(1){transition-delay:.04s}
-.stagger.visible>*:nth-child(2){transition-delay:.10s}
-.stagger.visible>*:nth-child(3){transition-delay:.16s}
-.stagger.visible>*:nth-child(4){transition-delay:.22s}
-.stagger.visible>*:nth-child(5){transition-delay:.28s}
-.stagger.visible>*:nth-child(6){transition-delay:.34s}
-.stagger.visible>*:nth-child(7){transition-delay:.40s}
-.stagger.visible>*:nth-child(8){transition-delay:.46s}
-
-@media(prefers-reduced-motion:reduce){
-  .fade-up,.fade-in,.fade-left,.fade-right,.stagger>*{
-    opacity:1!important;transform:none!important;transition:none!important;
+@media (prefers-reduced-motion: reduce) {
+  .fade-up {
+    transition: none;
+    opacity: 1;
+    transform: none;
   }
 }
